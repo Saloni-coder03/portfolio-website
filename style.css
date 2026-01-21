@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+/* ================= HEADER ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #aaa;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f5b000;
+}
+
+/* ================= HERO ================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hello {
+    color: #f5b000;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: #f5b000;
+}
+
+.hero-text h3 {
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.primary {
+    background: #f5b000;
+    color: #000;
+}
+
+.secondary {
+    border: 1px solid #555;
+    color: #fff;
+}
+
+.hero-image img {
+    width: 350px;
+}
+
+/* ================= ABOUT ================= */
+.about {
+    display: flex;
+    align-items: center;
+    padding: 100px 80px;
+    gap: 60px;
+}
+
+.about-image img {
+    width: 300px;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.about-text ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.about-text ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.projects {
+    margin-bottom: 20px;
+}
+
+/* ================= SKILLS ================= */
+.skills {
+    padding: 80px;
+}
+
+.skills h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill span {
+    font-size: 14px;
+}
+
+.bar {
+    background: #222;
+    height: 8px;
+    border-radius: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: #f5b000;
+}
+
+/* Skill percentages */
+.java { width: 69%; }
+.html { width: 85%; }
+.javascript { width: 70%; }
+.css { width: 83%; }
+
